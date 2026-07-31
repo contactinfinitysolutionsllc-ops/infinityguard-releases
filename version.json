@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "channel": "stable",
-  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.1/InfinityGuard_Setup_1.2.1.exe",
-  "sha256": "0f4f9a97849ab7df954f1da627851035d51479bab15e27deaac29ea6873c7087",
-  "size": 355259832,
-  "release_notes": "Quieter and more accurate. DNS tunnel heuristics now collapse into a single 'Network watch' list instead of flooding the log, and behavioral anomalies only surface when a scan corroborates them — far fewer false alarms. InfinityGuard no longer flags its own components, and a bug that could interfere with game anti-cheat protection is fixed. Adds a Suppressed-Detections manager and a one-click release for contained processes. Hardened self-updates, engine updates, and internal safety guards.",
+  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.2/InfinityGuard_Setup_1.2.2.exe",
+  "sha256": "7bf396f7d54e1f9918be23a9644bf007b0d95bcfbf2ec1d48860ed684b4166e5",
+  "size": 355252827,
+  "release_notes": "Fewer false alarms and a fix for updates being blocked. DNS tunnel heuristics on busy shopping/CDN sites now collapse into a quiet 'Network watch' list instead of flooding the log, and behavioral anomalies only surface when a scan corroborates them. InfinityGuard no longer flags its own components, and a bug that could interfere with game anti-cheat is fixed. Important: a threat-feed entry could cause IG to block GitHub's download host and break its own updates — that host is now permanently allow-listed. Also adds a Suppressed-Detections manager, one-click release for contained processes, and verified self-updates.",
   "released_at": "2026-07-31",
   "mandatory": false
 }
