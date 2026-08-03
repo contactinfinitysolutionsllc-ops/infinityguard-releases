@@ -1,10 +1,10 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "channel": "stable",
-  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.2/InfinityGuard_Setup_1.2.2.exe",
-  "sha256": "7bf396f7d54e1f9918be23a9644bf007b0d95bcfbf2ec1d48860ed684b4166e5",
-  "size": 355252827,
-  "release_notes": "Fewer false alarms and a fix for updates being blocked. DNS tunnel heuristics on busy shopping/CDN sites now collapse into a quiet 'Network watch' list instead of flooding the log, and behavioral anomalies only surface when a scan corroborates them. InfinityGuard no longer flags its own components, and a bug that could interfere with game anti-cheat is fixed. Important: a threat-feed entry could cause IG to block GitHub's download host and break its own updates — that host is now permanently allow-listed. Also adds a Suppressed-Detections manager, one-click release for contained processes, and verified self-updates.",
-  "released_at": "2026-07-31",
+  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.3/InfinityGuard_Setup_1.2.3.exe",
+  "sha256": "75d20e2ad03553c9e998c0a8ec226ff8982033bfea06ef85ec0f3900919caaa0",
+  "size": 355262560,
+  "release_notes": "Fixes a bug that could block your microphone and camera — breaking voice chat and video calls in games, Discord, Zoom and Teams. Mic and camera access is now yours to control, while Privacy Sentinel keeps watching for anything that tries to spy through them. Quarantine is hardened too: the vault encryption key is now protected by Windows DPAPI instead of sitting on disk in plaintext (existing quarantines migrate automatically). Fixes a case where InfinityGuard's fileless-threat response could terminate a protected or whitelisted process, and corrects a version mix-up that could repeatedly nag you to update to a version you already had.",
+  "released_at": "2026-08-02",
   "mandatory": false
 }
