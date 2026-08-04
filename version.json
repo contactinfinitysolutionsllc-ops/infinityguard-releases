@@ -1,10 +1,10 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "channel": "stable",
-  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.3/InfinityGuard_Setup_1.2.3.exe",
-  "sha256": "75d20e2ad03553c9e998c0a8ec226ff8982033bfea06ef85ec0f3900919caaa0",
-  "size": 355262560,
-  "release_notes": "Fixes a bug that could block your microphone and camera — breaking voice chat and video calls in games, Discord, Zoom and Teams. Mic and camera access is now yours to control, while Privacy Sentinel keeps watching for anything that tries to spy through them. Quarantine is hardened too: the vault encryption key is now protected by Windows DPAPI instead of sitting on disk in plaintext (existing quarantines migrate automatically). Fixes a case where InfinityGuard's fileless-threat response could terminate a protected or whitelisted process, and corrects a version mix-up that could repeatedly nag you to update to a version you already had.",
-  "released_at": "2026-08-02",
+  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.4/InfinityGuard_Setup_1.2.4.exe",
+  "sha256": "789fd0a9dec70917acf44de9444a5fdc0be55bbcdc3f9164880e8fcf73f1af10",
+  "size": 355269420,
+  "release_notes": "Improves license reliability and restores two detection capabilities. Activating or removing a license now applies cleanly with clear on-screen feedback, and plan changes — including a lapsed subscription — correctly re-apply your entitlements (an expired plan now reverts to Free as it should). Under the hood: a behavioral monitor that watches for ransomware precursors (shadow-copy deletion, security-process tampering) had silently stopped running and is active again, and threats caught by YARA rules now move to quarantine correctly instead of failing. Updating from any older version also lands on the newest in a single step.",
+  "released_at": "2026-08-03",
   "mandatory": false
 }
