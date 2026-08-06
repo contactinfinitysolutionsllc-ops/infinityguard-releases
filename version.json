@@ -1,10 +1,10 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "channel": "stable",
-  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.4/InfinityGuard_Setup_1.2.4.exe",
-  "sha256": "789fd0a9dec70917acf44de9444a5fdc0be55bbcdc3f9164880e8fcf73f1af10",
-  "size": 355269420,
-  "release_notes": "Improves license reliability and restores two detection capabilities. Activating or removing a license now applies cleanly with clear on-screen feedback, and plan changes — including a lapsed subscription — correctly re-apply your entitlements (an expired plan now reverts to Free as it should). Under the hood: a behavioral monitor that watches for ransomware precursors (shadow-copy deletion, security-process tampering) had silently stopped running and is active again, and threats caught by YARA rules now move to quarantine correctly instead of failing. Updating from any older version also lands on the newest in a single step.",
-  "released_at": "2026-08-03",
+  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.5/InfinityGuard_Setup_1.2.5.exe",
+  "sha256": "69cc1a5c04516d787f553ac1eb96c8f4964aea4d0c0ddd1ce26c3610820fc93c",
+  "size": 355267202,
+  "release_notes": "Please install this update manually — download it from https://infinityguard.io and run it over your current version (your settings, license, and quarantined items are preserved). Earlier versions can't apply updates automatically; this is the last manual step — updates install themselves from 1.2.5 on. What's new: far fewer false positives — Windows Defender now has the final say before any file is quarantined; the in-app updater is fixed so updates install visibly instead of failing silently; expanded ClamAV detection is restored; your quarantine vault survives updates without losing files or wasting disk; and routine driver updates no longer create a wall of notifications.",
+  "released_at": "2026-08-06",
   "mandatory": false
 }
