@@ -4,7 +4,7 @@
   "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.5/InfinityGuard_Setup_1.2.5.exe",
   "sha256": "69cc1a5c04516d787f553ac1eb96c8f4964aea4d0c0ddd1ce26c3610820fc93c",
   "size": 355267202,
-  "release_notes": "Please install this update manually — download it from https://infinityguard.io and run it over your current version (your settings, license, and quarantined items are preserved). Earlier versions can't apply updates automatically; this is the last manual step — updates install themselves from 1.2.5 on. What's new: far fewer false positives — Windows Defender now has the final say before any file is quarantined; the in-app updater is fixed so updates install visibly instead of failing silently; expanded ClamAV detection is restored; your quarantine vault survives updates without losing files or wasting disk; and routine driver updates no longer create a wall of notifications.",
+  "release_notes": "Please install this update manually — download it from https://infinityguard.infinityhub.dev and run it over your current version (your settings, license, and quarantined items are preserved). Earlier versions can't apply updates automatically; this is the last manual step — updates install themselves from 1.2.5 on. What's new: far fewer false positives — Windows Defender now has the final say before any file is quarantined; the in-app updater is fixed so updates install visibly instead of failing silently; expanded ClamAV detection is restored; your quarantine vault survives updates without losing files or wasting disk; and routine driver updates no longer create a wall of notifications.",
   "released_at": "2026-08-06",
   "mandatory": false
 }
