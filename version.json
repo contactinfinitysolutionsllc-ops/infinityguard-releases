@@ -1,10 +1,10 @@
 {
-  "version": "1.2.5",
+  "version": "1.2.6",
   "channel": "stable",
-  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.5/InfinityGuard_Setup_1.2.5.exe",
-  "sha256": "69cc1a5c04516d787f553ac1eb96c8f4964aea4d0c0ddd1ce26c3610820fc93c",
-  "size": 355267202,
-  "release_notes": "Please install this update manually — download it from https://infinityguard.infinityhub.dev and run it over your current version (your settings, license, and quarantined items are preserved). Earlier versions can't apply updates automatically; this is the last manual step — updates install themselves from 1.2.5 on. What's new: far fewer false positives — Windows Defender now has the final say before any file is quarantined; the in-app updater is fixed so updates install visibly instead of failing silently; expanded ClamAV detection is restored; your quarantine vault survives updates without losing files or wasting disk; and routine driver updates no longer create a wall of notifications.",
-  "released_at": "2026-08-06",
+  "download_url": "https://github.com/contactinfinitysolutionsllc-ops/infinityguard-releases/releases/download/v1.2.6/InfinityGuard_Setup_1.2.6.exe",
+  "sha256": "2c02b8b98cfd687828f659a9154a335c8375b9970bf2db1bfd87cb963d36884a",
+  "size": 355269820,
+  "release_notes": "Smoother, lighter, and friendlier to your network. This update fixes slowdowns some users saw while browsing, makes InfinityGuard step out of the way for VPNs, and reports scan results more honestly \u2014 all while keeping the same protection. No more DNS slowdowns. Fixed the rare \"connected, but pages won't load\" hang that happened when the malware-domain blocklist slowed Windows' name resolution. The highest-risk malware and phishing domains are still blocked at the system level \u2014 now applied in a way that keeps your connection fast. Works cleanly with your VPN. When you connect a VPN (Proton, WireGuard, and others), InfinityGuard now recognizes it within about a second and steps aside so the VPN owns your DNS \u2014 then restores full protection the moment you disconnect. No more stalled browser when toggling a VPN on or off. Honest scan results. Scans now report only the threats InfinityGuard actually confirmed and handled \u2014 not the false positives it already cleared. InfinityGuard also no longer scans or flags its own files, and you can add your own folders to skip. Quarantine reliability. Fixed a case where Windows Defender's own protected files could be mishandled, and improved how restores handle files Windows guards. Browser extension fixes. Corrected fingerprint-protection and tracker-blocking errors that could misbehave on some sites, so privacy protection loads fully on every page. Steadier under the hood. Continued reliability work \u2014 crash recovery, honest protection status, and cleaner startup. Your settings, license, and quarantined items are preserved on update.",
+  "released_at": "2026-08-14",
   "mandatory": false
 }
